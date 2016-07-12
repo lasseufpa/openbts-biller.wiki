@@ -11,15 +11,15 @@ Para fazer modificações no sistema é aconselhado que se siga as regras defini
 
 Para fazer modificações no OpenBTS é necessário o conhecimento em:
 
-C++ 
-OpenBTS
-GSM
-GPRS
-JSON
-HTTP
-cURL
-[cURLpp](http://www.curlpp.org)
-[JSONCpp](https://github.com/open-source-parsers/jsoncpp)
+* C++ 
+* OpenBTS
+* GSM
+* GPRS
+* JSON
+* HTTP
+* cURL
+* [cURLpp](http://www.curlpp.org)
+* [JSONCpp](https://github.com/open-source-parsers/jsoncpp)
 
 
 O “plugin” do OpenBTS basicamente monitora o OpenBTS e sempre que um pacote de dados for recebido ou transferido uma requisição HTTP é enviada para o back-end para que o tamanho, em bytes, do pacote transferido seja descontado o usuário que recebeu e/ou envidou o pacote.
