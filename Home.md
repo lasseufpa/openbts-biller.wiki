@@ -2,6 +2,10 @@ Welcome to the openbts-biller wiki!
 
 The wiki is only in Portuguese for now but a future version in English is planned.
 
+Para ver o manual de instalação do CELCOMBiller aperte [aqui](https://docs.google.com/document/d/1mYQn89K7JwXHz5MfORVF36PgqTYvR4phQUfBoFc2ItM/edit?usp=sharing) 
+
+Para ver o manual de uso do CELCOMBiller aperte [aqui](https://docs.google.com/document/d/1ENqupGNr4sEumT2YEv1U0FkJt7xOhkwbWucH3NoC0Qw/edit?usp=sharing)
+
 Para ver o manual do desenvolvedor do CELCOMBiller aperte [aqui](https://docs.google.com/document/d/11D9Pk86Xuaq6gn2b5A1oAPM0pjXtoMgW12KDatlkIjw/edit?usp=sharing)
 
 
